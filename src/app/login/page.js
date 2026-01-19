@@ -6,8 +6,8 @@ import { useState } from "react";
 
 export default function LoginPage() {
   const router = useRouter();
-  const [email, setEmail] = useState("admin@bcs.local");
-  const [password, setPassword] = useState("Admin@12345");
+  const [email, setEmail] = useState("owner@bcs.local");
+  const [password, setPassword] = useState("Owner@12345");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
@@ -27,9 +27,14 @@ export default function LoginPage() {
 
   return (
     <div className="min-h-screen flex items-center justify-center p-6">
-      <form onSubmit={onSubmit} className="w-full max-w-sm bg-white rounded-xl shadow p-6">
+      <form
+        onSubmit={onSubmit}
+        className="w-full max-w-sm bg-white rounded-xl shadow p-6"
+      >
         <h1 className="text-xl font-semibold">BCS Admin Login</h1>
-        <p className="text-sm text-gray-600 mt-1">Use your admin credentials.</p>
+        <p className="text-sm text-gray-600 mt-1">
+          Use your admin credentials.
+        </p>
 
         <div className="mt-4">
           <label className="block text-sm font-medium">Email</label>
